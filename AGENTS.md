@@ -1,5 +1,15 @@
 # Istruzioni per gli agenti
 
+## Riuso rapido: cosa c'è in questa repository
+
+Kit modulare per giochi didattici, distinto dal corso LAIKA.
+
+**Da recuperare o valutare:** `src/core/turns.js`, `engine.js`, `schema.js`, `src/runner/index.js` (L01–L09,L12): turni, azioni, progetti, eventi, crisi, replay; `queue.js`, `chain.js` (L10–L11): attese e filiere; `src/interactions/`, `src/visual/`, `bottega/` (L14–L27): hotspot, SVG, figure e regia; `tests/`, `scripts/allievo-finto.cjs` (L31–L35): QA.
+
+**Da non copiare / limiti:** Non trasferire il canone russo o asset non verificati. La sequenza standard e le crisi una tantum non equivalgono automaticamente al ciclo Feudo; estendere il kit con test. Non sostituire giochi approvati con versioni semplificate.
+
+**Inventario completo:** [docs/COMPONENTI-RIUTILIZZABILI.md](docs/COMPONENTI-RIUTILIZZABILI.md). Gli ID rimandano alle voci con percorsi, API, dipendenze, applicazioni e priorità. Leggere il sorgente e i test al commit scelto prima di importare; questo indice è autosufficiente e non richiede altri cataloghi.
+
 Repository di un **kit di giochi didattici** (motore riutilizzabile) e del primo corso costruito con esso, **LAIKA**, sulla Rivoluzione russa e l'URSS. Lingua di lavoro: italiano. Non usare emoji nei file.
 
 **Regola di stile per tutti i testi del gioco e della home:** in italiano non si mette la virgola prima di «e», «ed», «o», «od», «né» (niente «virgola di Oxford»). Se la frase senza virgola diventa ambigua o troppo lunga, si spezza in due frasi o si usa il punto e virgola. Il test `tests/laika-virgola.test.js` la controlla.
@@ -78,7 +88,7 @@ Se due documenti si contraddicono si corregge quello che sbaglia rispetto a DECI
 
 ## Controllo di riuso prima dell'implementazione
 
-Prima di un nuovo gioco, di un cambio di motore o di una funzionalità riutilizzabile, leggere [l'inventario locale](docs/COMPONENTI-RIUTILIZZABILI.md) e, se autorizzati, il catalogo trasversale privato fornito dal titolare. Consultare il sorgente e i test dei candidati, non solo il nome della repository o il README. Registrare in `docs/DECISIONE-RIUSO.md` o in un ADR equivalente: requisiti e ciclo utente, repo/percorso/commit dei candidati, comportamento da preservare, lacune, licenze, decisione motivata (riuso/adattamento/estensione/nuovo), prove e limiti. Se il catalogo non è accessibile, segnalarlo e non presumere l'assenza di alternative. Non inserire riferimenti privati o dati riservati in documenti pubblici.
+Prima di un nuovo gioco, di un cambio di motore o di una funzionalità riutilizzabile, leggere [l'inventario locale](docs/COMPONENTI-RIUTILIZZABILI.md). Consultare il sorgente e i test dei candidati, non solo il nome della repository o il README. Registrare in `docs/DECISIONE-RIUSO.md` o in un ADR equivalente: requisiti e ciclo utente, repo/percorso/commit dei candidati, comportamento da preservare, lacune, licenze, decisione motivata (riuso/adattamento/estensione/nuovo), prove e limiti. Non inserire riferimenti privati o dati riservati in documenti pubblici.
 
 Per giochi gestionali, confrontare [Mappa del Feudo](https://github.com/halmob01/sito-feudo) come riferimento di game design e [il kit Laika](https://github.com/halmob01/laika/blob/main/docs/CREARE-UN-GIOCO.md) come candidato infrastrutturale. Un motore narrativo a scene non sostituisce un ciclo gestionale ricorrente. Per un seguito, verificare parità delle meccaniche e un prototipo verticale prima di estendere i contenuti. Test di correttezza, numero di percorsi o bot non sostituiscono il collaudo con utenti. Le regole locali e le decisioni approvate restano vincolanti; questo controllo non autorizza modifiche al gioco o al canone.
 
