@@ -74,3 +74,12 @@ Se due documenti si contraddicono si corregge quello che sbaglia rispetto a DECI
 - `npm test` (Node) e, se tocchi visual, bottega o pagine, `npm run test:browser` (Chromium/WebKit; in CI entrambi). A fine unità anche una partita dell'allievo finto (`npm run serve`, poi `npm run allievo`).
 - Non dichiarare verificato ciò che non hai eseguito: scrivi comandi, risultati e limiti.
 - Una PR per incarico, con descrizione, evidenze e ciò che resta aperto ([METODO](docs/laika/METODO.md) §6).
+
+
+## Controllo di riuso prima dell'implementazione
+
+Prima di un nuovo gioco, di un cambio di motore o di una funzionalità riutilizzabile, leggere [l'inventario locale](docs/COMPONENTI-RIUTILIZZABILI.md) e, se autorizzati, il catalogo trasversale privato fornito dal titolare. Consultare il sorgente e i test dei candidati, non solo il nome della repository o il README. Registrare in `docs/DECISIONE-RIUSO.md` o in un ADR equivalente: requisiti e ciclo utente, repo/percorso/commit dei candidati, comportamento da preservare, lacune, licenze, decisione motivata (riuso/adattamento/estensione/nuovo), prove e limiti. Se il catalogo non è accessibile, segnalarlo e non presumere l'assenza di alternative. Non inserire riferimenti privati o dati riservati in documenti pubblici.
+
+Per giochi gestionali, confrontare [Mappa del Feudo](https://github.com/halmob01/sito-feudo) come riferimento di game design e [il kit Laika](https://github.com/halmob01/laika/blob/main/docs/CREARE-UN-GIOCO.md) come candidato infrastrutturale. Un motore narrativo a scene non sostituisce un ciclo gestionale ricorrente. Per un seguito, verificare parità delle meccaniche e un prototipo verticale prima di estendere i contenuti. Test di correttezza, numero di percorsi o bot non sostituiscono il collaudo con utenti. Le regole locali e le decisioni approvate restano vincolanti; questo controllo non autorizza modifiche al gioco o al canone.
+
+Questa regola integra, senza sostituire, i controlli G1–G5, gli incarichi K e METODO §7. Il contratto del kit resta CREARE-UN-GIOCO.md. Non cambia piano, canone o approvazioni.
