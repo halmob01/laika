@@ -36,6 +36,7 @@ Quando due documenti dicono cose diverse vale il primo di questa lista; l'altro 
 
 | Documento | Che cosa dice |
 |---|---|
+| [COMPONENTI-RIUTILIZZABILI](COMPONENTI-RIUTILIZZABILI.md) | Inventario del kit: API, applicazioni, dipendenze, limiti e priorità di riuso in altri giochi |
 | [CREARE-UN-GIOCO](CREARE-UN-GIOCO.md) | Contratto dati, motore, API, unità, home di un progetto |
 | [MOTION](MOTION.md) | Animazioni e sequenze |
 | [RIG-AUTHORING](RIG-AUTHORING.md), [SVG-AUTHORING](SVG-AUTHORING.md) | Preparare figure e illustrazioni animabili |
