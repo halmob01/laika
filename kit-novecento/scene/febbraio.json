@@ -1,0 +1,1074 @@
+{
+ "titolo": "La coda diventa corteo",
+ "tema": "pietrogrado",
+ "neve": 0.62,
+ "usura": 0.7,
+ "seme": 4,
+ "camera": {
+  "centro": [
+   10,
+   10,
+   2.5
+  ],
+  "largo": 64
+ },
+ "sole": {
+  "az": 8,
+  "el": 17,
+  "forza": 5.9,
+  "colore": "#ffcf98",
+  "morbido": 1.5
+ },
+ "cielo": {
+  "colore": "#5f87a8",
+  "forza": 1.05
+ },
+ "cose": [
+  {
+   "asset": "lastra",
+   "mat": "strada",
+   "punti": [
+    [
+     2.6,
+     -60
+    ],
+    [
+     17,
+     -60
+    ],
+    [
+     17,
+     80
+    ],
+    [
+     2.6,
+     80
+    ]
+   ],
+   "neve": 0.56,
+   "tracce": 0
+  },
+  {
+   "asset": "lastra",
+   "mat": "marciapiede",
+   "pos": [
+    0,
+    0,
+    0.16
+   ],
+   "punti": [
+    [
+     -60,
+     -60
+    ],
+    [
+     2.6,
+     -60
+    ],
+    [
+     2.6,
+     80
+    ],
+    [
+     -60,
+     80
+    ]
+   ],
+   "spessore": 0.5,
+   "neve": 0.6
+  },
+  {
+   "asset": "lastra",
+   "mat": "marciapiede",
+   "pos": [
+    0,
+    0,
+    0.16
+   ],
+   "punti": [
+    [
+     17,
+     -60
+    ],
+    [
+     21,
+     -60
+    ],
+    [
+     21,
+     80
+    ],
+    [
+     17,
+     80
+    ]
+   ],
+   "spessore": 0.5,
+   "neve": 0.6
+  },
+  {
+   "asset": "lastra",
+   "mat": "ghiaccio",
+   "pos": [
+    0,
+    0,
+    -4.6
+   ],
+   "punti": [
+    [
+     20,
+     -80
+    ],
+    [
+     120,
+     -80
+    ],
+    [
+     120,
+     100
+    ],
+    [
+     20,
+     100
+    ]
+   ],
+   "neve": 0.93
+  },
+  {
+   "asset": "muretto",
+   "pos": [
+    21,
+    -60,
+    0.1
+   ],
+   "rz": 90,
+   "lung": 80,
+   "sotto": 5
+  },
+  {
+   "asset": "muretto",
+   "pos": [
+    21,
+    32.5,
+    0.1
+   ],
+   "rz": 90,
+   "lung": 50,
+   "sotto": 5
+  },
+  {
+   "asset": "ponte",
+   "pos": [
+    21,
+    26,
+    0.05
+   ],
+   "lung": 60,
+   "larg": 12,
+   "campate": 3,
+   "sotto": 4.6,
+   "neve": 0.8
+  },
+  {
+   "asset": "edificio",
+   "_": "forno",
+   "pos": [
+    0,
+    -6,
+    0.1
+   ],
+   "rz": 90,
+   "campate": 6,
+   "piani": 2,
+   "profondita": 10,
+   "muro": "intonaco_a",
+   "terra": [
+    "vetrina",
+    "vetrina",
+    "porta",
+    "vetrina",
+    "portone",
+    "finestra"
+   ],
+   "insegna": [
+    "ХЛѢБЪ",
+    0,
+    4
+   ],
+   "luci": 0.34,
+   "seme": 3,
+   "neve": 0.86,
+   "bugnato": true,
+   "frontoni": false
+  },
+  {
+   "asset": "edificio",
+   "pos": [
+    0,
+    13.5,
+    0.1
+   ],
+   "rz": 90,
+   "campate": 7,
+   "piani": 4,
+   "profondita": 12,
+   "muro": "intonaco_b",
+   "terra": [
+    "finestra",
+    "portone",
+    "finestra"
+   ],
+   "arco": true,
+   "lesene": true,
+   "luci": 0.06,
+   "seme": 5,
+   "neve": 0.86,
+   "bugnato": true,
+   "frontoni": true
+  },
+  {
+   "asset": "edificio",
+   "pos": [
+    0,
+    38,
+    0.1
+   ],
+   "rz": 90,
+   "campate": 8,
+   "piani": 3,
+   "profondita": 12,
+   "muro": "intonaco_c",
+   "luci": 0.06,
+   "seme": 6,
+   "neve": 0.86,
+   "bugnato": true,
+   "frontoni": true
+  },
+  {
+   "asset": "edificio",
+   "pos": [
+    0,
+    -27,
+    0.1
+   ],
+   "rz": 90,
+   "campate": 6,
+   "piani": 3,
+   "profondita": 11,
+   "muro": "intonaco_c",
+   "terra": [
+    "finestra",
+    "porta",
+    "vetrina"
+   ],
+   "luci": 0.06,
+   "seme": 7,
+   "neve": 0.86,
+   "bugnato": true,
+   "frontoni": true
+  },
+  {
+   "asset": "edificio",
+   "pos": [
+    0,
+    -48,
+    0.1
+   ],
+   "rz": 90,
+   "campate": 6,
+   "piani": 4,
+   "profondita": 11,
+   "muro": "intonaco_b",
+   "seme": 8,
+   "neve": 0.86,
+   "bugnato": true,
+   "frontoni": true,
+   "luci": 0.06
+  },
+  {
+   "asset": "edificio",
+   "_": "officina",
+   "pos": [
+    -21,
+    -14,
+    0.1
+   ],
+   "rz": 90,
+   "campate": 8,
+   "passo": 4.4,
+   "piani": 2,
+   "alt": 4.6,
+   "profondita": 20,
+   "muro": "mattone",
+   "finestra": "grande",
+   "terra": [
+    "grande"
+   ],
+   "tetto": "sega",
+   "arco": true,
+   "lesene": true,
+   "luci": 0.3,
+   "comignoli": 0,
+   "seme": 9,
+   "neve": 0.86,
+   "bugnato": false,
+   "frontoni": false
+  },
+  {
+   "asset": "ciminiera",
+   "pos": [
+    -17,
+    15
+   ],
+   "alt": 21
+  },
+  {
+   "asset": "ciminiera",
+   "pos": [
+    -18,
+    -20
+   ],
+   "alt": 17,
+   "r": 1.2
+  },
+  {
+   "asset": "fumo",
+   "pos": [
+    -17,
+    15,
+    20.5
+   ],
+   "alt": 16,
+   "vento": [
+    -0.3,
+    -1.0
+   ],
+   "seme": 2
+  },
+  {
+   "asset": "fumo",
+   "pos": [
+    -18,
+    -20,
+    16.7
+   ],
+   "alt": 14,
+   "r": 0.9,
+   "vento": [
+    0.5,
+    -0.75
+   ],
+   "seme": 5
+  },
+  {
+   "asset": "binari",
+   "pos": [
+    8.2,
+    -60,
+    0.02
+   ],
+   "rz": 90,
+   "lung": 140,
+   "traversine": false,
+   "neve": 0.2
+  },
+  {
+   "asset": "binari",
+   "pos": [
+    12.2,
+    -60,
+    0.02
+   ],
+   "rz": 90,
+   "lung": 140,
+   "traversine": false,
+   "neve": 0.2
+  },
+  {
+   "asset": "tram",
+   "pos": [
+    12.2,
+    -13
+   ],
+   "rz": 90
+  },
+  {
+   "asset": "cumulo",
+   "pos": [
+    12.2,
+    -7.4
+   ],
+   "lung": 3,
+   "larg": 2,
+   "alt": 0.9
+  },
+  {
+   "asset": "cumulo",
+   "pos": [
+    14.2,
+    -14
+   ],
+   "rz": 90,
+   "lung": 8,
+   "alt": 0.8,
+   "seme": 3
+  },
+  {
+   "asset": "cumulo",
+   "pos": [
+    4.6,
+    -34
+   ],
+   "rz": 90,
+   "lung": 12,
+   "alt": 0.9,
+   "seme": 4
+  },
+  {
+   "asset": "cumulo",
+   "pos": [
+    4.5,
+    36
+   ],
+   "rz": 90,
+   "lung": 14,
+   "alt": 0.9,
+   "seme": 6
+  },
+  {
+   "asset": "cumulo",
+   "pos": [
+    19.6,
+    6
+   ],
+   "rz": 90,
+   "lung": 18,
+   "alt": 0.6,
+   "larg": 1.2,
+   "seme": 7
+  },
+  {
+   "asset": "lampione",
+   "pos": [
+    18,
+    -34,
+    0.16
+   ],
+   "ripeti": [
+    6,
+    [
+     0,
+     11.5,
+     0
+    ]
+   ]
+  },
+  {
+   "asset": "lampione",
+   "pos": [
+    30,
+    20.9,
+    0.2
+   ],
+   "ripeti": [
+    3,
+    [
+     14,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "asset": "lampione",
+   "pos": [
+    30,
+    31.1,
+    0.2
+   ],
+   "ripeti": [
+    3,
+    [
+     14,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "asset": "cavi",
+   "punti": [
+    [
+     12.2,
+     -60,
+     5.1
+    ],
+    [
+     12.2,
+     -30,
+     5.1
+    ],
+    [
+     12.2,
+     0,
+     5.1
+    ],
+    [
+     12.2,
+     30,
+     5.1
+    ],
+    [
+     12.2,
+     60,
+     5.1
+    ]
+   ],
+   "freccia": 0.15,
+   "r": 0.012
+  },
+  {
+   "asset": "cavi",
+   "punti": [
+    [
+     0,
+     33,
+     8
+    ],
+    [
+     18,
+     35,
+     4.6
+    ]
+   ],
+   "r": 0.012
+  },
+  {
+   "asset": "cavi",
+   "punti": [
+    [
+     0,
+     -10,
+     7
+    ],
+    [
+     18,
+     -11,
+     4.6
+    ]
+   ],
+   "r": 0.012
+  },
+  {
+   "asset": "colonna_manifesti",
+   "pos": [
+    18.8,
+    14.5,
+    0.16
+   ]
+  },
+  {
+   "asset": "carro",
+   "pos": [
+    6,
+    21
+   ],
+   "rz": 65,
+   "slitta": true,
+   "carico": "legna"
+  },
+  {
+   "asset": "carro",
+   "pos": [
+    15.2,
+    9
+   ],
+   "rz": 100,
+   "carico": "sacchi"
+  },
+  {
+   "asset": "albero",
+   "pos": [
+    19.3,
+    -20,
+    0.1
+   ],
+   "alt": 7.5,
+   "seme": 2
+  },
+  {
+   "asset": "albero",
+   "pos": [
+    19.3,
+    -3,
+    0.1
+   ],
+   "alt": 7,
+   "seme": 3
+  },
+  {
+   "asset": "albero",
+   "pos": [
+    -13.5,
+    8,
+    0
+   ],
+   "alt": 7.5,
+   "seme": 5
+  },
+  {
+   "asset": "striscione",
+   "pos": [
+    11.2,
+    14.2
+   ],
+   "rz": 60,
+   "testo": "ХЛѢБА",
+   "larg": 4.4,
+   "portatori": [],
+   "alt": 1.15
+  },
+  {
+   "asset": "cavallo",
+   "pos": [
+    29.1,
+    23.4,
+    0.05
+   ],
+   "rz": 188,
+   "cavaliere": "soldato"
+  },
+  {
+   "asset": "cavallo",
+   "pos": [
+    29.6,
+    26.2,
+    0.05
+   ],
+   "rz": 178,
+   "cavaliere": "soldato",
+   "passo": -0.2,
+   "manto": "cuoio"
+  },
+  {
+   "asset": "cavallo",
+   "pos": [
+    28.900000000000002,
+    29,
+    0.05
+   ],
+   "rz": 172,
+   "cavaliere": "soldato"
+  },
+  {
+   "asset": "braciere",
+   "pos": [
+    19.2,
+    20.2,
+    0.16
+   ]
+  },
+  {
+   "asset": "fumo",
+   "pos": [
+    19.2,
+    20.2,
+    1.2
+   ],
+   "alt": 6,
+   "r": 0.2,
+   "vento": [
+    0.3,
+    -0.9
+   ],
+   "densita": 0.22,
+   "seme": 8
+  },
+  {
+   "asset": "braciere",
+   "pos": [
+    4,
+    -12,
+    0
+   ]
+  },
+  {
+   "asset": "fumo",
+   "pos": [
+    4,
+    -12,
+    1.1
+   ],
+   "alt": 6,
+   "r": 0.2,
+   "vento": [
+    0.3,
+    -0.9
+   ],
+   "densita": 0.22,
+   "seme": 9
+  },
+  {
+   "asset": "fumo",
+   "_": "stufa del forno",
+   "pos": [
+    -6.6,
+    6.4,
+    12
+   ],
+   "alt": 9,
+   "r": 0.45,
+   "vento": [
+    -0.2,
+    -1
+   ],
+   "densita": 0.7,
+   "seme": 4
+  }
+ ],
+ "gruppi": [
+  {
+   "_": "la coda del pane",
+   "tipo": "coda",
+   "n": 58,
+   "percorso": [
+    [
+     1.5,
+     0.6
+    ],
+    [
+     1.5,
+     -34
+    ]
+   ],
+   "larghezza": 0.62,
+   "file": 2,
+   "passo": 0.78,
+   "z": 0.16,
+   "ruoli": [
+    "operaia",
+    "operaia",
+    "operaia",
+    "anziana",
+    "anziana",
+    "bambino",
+    "borghese"
+   ],
+   "pose": [
+    "infreddolito",
+    "infreddolito",
+    "fermo"
+   ],
+   "mani": [
+    null,
+    null,
+    "cesto"
+   ],
+   "guarda": 90
+  },
+  {
+   "_": "chi esce dalla coda",
+   "tipo": "folla",
+   "n": 36,
+   "percorso": [
+    [
+     3.4,
+     -4
+    ],
+    [
+     7,
+     3
+    ],
+    [
+     9,
+     9
+    ]
+   ],
+   "larghezza": 4.5,
+   "ruoli": [
+    "operaia",
+    "operaia",
+    "anziana",
+    "operaio"
+   ],
+   "pose": [
+    "cammina",
+    "cammina",
+    "grida",
+    "porta"
+   ],
+   "mani": [
+    null,
+    null,
+    null,
+    "cesto"
+   ]
+  },
+  {
+   "_": "la testa del corteo",
+   "tipo": "folla",
+   "n": 150,
+   "percorso": [
+    [
+     8,
+     8
+    ],
+    [
+     11,
+     17
+    ],
+    [
+     14.5,
+     23
+    ]
+   ],
+   "larghezza": 8.5,
+   "ruoli": [
+    "operaia",
+    "operaia",
+    "operaia",
+    "anziana",
+    "operaio",
+    "operaio",
+    "bambino"
+   ],
+   "pose": [
+    "cammina",
+    "cammina",
+    "grida",
+    "braccia_alte"
+   ],
+   "minimo": 0.52
+  },
+  {
+   "_": "bandiere",
+   "tipo": "folla",
+   "n": 4,
+   "percorso": [
+    [
+     11,
+     17
+    ],
+    [
+     16.5,
+     24.5
+    ]
+   ],
+   "larghezza": 7,
+   "ruoli": [
+    "operaio"
+   ],
+   "pose": [
+    "porta"
+   ],
+   "mani": [
+    "bandiera"
+   ]
+  },
+  {
+   "_": "gli operai dall'officina",
+   "tipo": "folla",
+   "n": 38,
+   "percorso": [
+    [
+     6,
+     34
+    ],
+    [
+     11,
+     26
+    ]
+   ],
+   "larghezza": 6,
+   "ruoli": [
+    "operaio"
+   ],
+   "pose": [
+    "cammina",
+    "corre",
+    "braccia_alte"
+   ]
+  },
+  {
+   "_": "il cordone",
+   "tipo": "fila",
+   "n": 20,
+   "percorso": [
+    [
+     22.4,
+     21.2
+    ],
+    [
+     22.4,
+     31
+    ]
+   ],
+   "larghezza": -1.15,
+   "file": 2,
+   "passo": 1.0,
+   "z": 0.05,
+   "ruoli": [
+    "soldato"
+   ],
+   "pose": [
+    "guardia"
+   ],
+   "mani": [
+    "fucile"
+   ],
+   "guarda": 180
+  },
+  {
+   "_": "chi passa sul ghiaccio",
+   "tipo": "folla",
+   "n": 26,
+   "percorso": [
+    [
+     23.5,
+     11
+    ],
+    [
+     30,
+     8
+    ],
+    [
+     40,
+     5
+    ],
+    [
+     52,
+     5
+    ]
+   ],
+   "larghezza": 2.4,
+   "z": -4.6,
+   "ruoli": [
+    "operaio",
+    "operaia"
+   ],
+   "pose": [
+    "cammina",
+    "cammina",
+    "corre"
+   ]
+  },
+  {
+   "_": "chi parla ai soldati",
+   "tipo": "folla",
+   "n": 5,
+   "percorso": [
+    [
+     19.6,
+     22.6
+    ],
+    [
+     19.8,
+     28.6
+    ]
+   ],
+   "larghezza": 0.9,
+   "z": 0.16,
+   "ruoli": [
+    "operaia"
+   ],
+   "pose": [
+    "parla",
+    "fermo",
+    "parla"
+   ],
+   "guarda": 0,
+   "minimo": 0.9
+  }
+ ],
+ "lampade": [
+  {
+   "pos": [
+    1.6,
+    -3.4,
+    2.6
+   ],
+   "watt": 160
+  },
+  {
+   "pos": [
+    1.6,
+    3.2,
+    2.6
+   ],
+   "watt": 160
+  },
+  {
+   "pos": [
+    18,
+    12,
+    4
+   ],
+   "watt": 90
+  },
+  {
+   "pos": [
+    18,
+    0.5,
+    4
+   ],
+   "watt": 90
+  },
+  {
+   "pos": [
+    18,
+    -11,
+    4
+   ],
+   "watt": 90
+  },
+  {
+   "pos": [
+    30,
+    21.5,
+    4
+   ],
+   "watt": 90
+  },
+  {
+   "pos": [
+    19.2,
+    20.2,
+    1.5
+   ],
+   "watt": 45,
+   "colore": "#ffb45a"
+  },
+  {
+   "pos": [
+    4,
+    -12,
+    1.5
+   ],
+   "watt": 45,
+   "colore": "#ffb45a"
+  }
+ ],
+ "pittura": {
+  "forza": 0.6
+ },
+ "persone": [
+  {
+   "ruolo": "operaia",
+   "posa": "regge",
+   "pos": [
+    9.75,
+    12.49
+   ],
+   "rz": -30
+  },
+  {
+   "ruolo": "operaio",
+   "posa": "regge",
+   "pos": [
+    11.95,
+    16.31
+   ],
+   "rz": -30
+  }
+ ]
+}

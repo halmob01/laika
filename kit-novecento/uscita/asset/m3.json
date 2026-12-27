@@ -1,0 +1,20 @@
+{
+ "asset": "carro",
+ "parametri": {
+  "carico": "sacchi"
+ },
+ "tema": "pietrogrado",
+ "neve": 0,
+ "usura": 0.6,
+ "rz": 30.0,
+ "pixel_per_metro": 42.0,
+ "ancora_px": [
+  92.2,
+  106.8
+ ],
+ "misure_m": [
+  5.46,
+  4.24,
+  1.64
+ ]
+}

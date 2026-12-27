@@ -1,0 +1,21 @@
+{
+ "asset": "figura",
+ "parametri": {
+  "ruolo": "marinaio",
+  "posa": "cammina"
+ },
+ "tema": "pietrogrado",
+ "neve": 0,
+ "usura": 0.6,
+ "rz": -35.0,
+ "pixel_per_metro": 105.0,
+ "ancora_px": [
+  100.2,
+  256.2
+ ],
+ "misure_m": [
+  1.4,
+  1.28,
+  1.89
+ ]
+}

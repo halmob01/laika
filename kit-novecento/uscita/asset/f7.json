@@ -1,0 +1,21 @@
+{
+ "asset": "figura",
+ "parametri": {
+  "ruolo": "bambino",
+  "posa": "corre"
+ },
+ "tema": "pietrogrado",
+ "neve": 0,
+ "usura": 0.6,
+ "rz": -35.0,
+ "pixel_per_metro": 105.0,
+ "ancora_px": [
+  92.3,
+  202.4
+ ],
+ "misure_m": [
+  1.27,
+  1.13,
+  1.19
+ ]
+}

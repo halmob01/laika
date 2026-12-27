@@ -1,0 +1,22 @@
+{
+ "asset": "figura",
+ "parametri": {
+  "ruolo": "operaio",
+  "posa": "porta",
+  "mano": "bandiera"
+ },
+ "tema": "pietrogrado",
+ "neve": 0,
+ "usura": 0.6,
+ "rz": -35.0,
+ "pixel_per_metro": 105.0,
+ "ancora_px": [
+  103.6,
+  395.1
+ ],
+ "misure_m": [
+  1.54,
+  1.37,
+  3.48
+ ]
+}

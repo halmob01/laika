@@ -1,0 +1,10 @@
+__pycache__/
+node_modules/
+*.blend1
+*.zip
+# si rigenerano con gli script
+/persone/
+gioco/ritratti/passate/
+gioco/*/*-r.png
+# immagini di altri autori: solo studio, resta il catalogo
+riferimenti/*/

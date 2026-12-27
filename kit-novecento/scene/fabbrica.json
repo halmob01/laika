@@ -1,0 +1,477 @@
+{
+ "titolo": "Fabbrica occupata",
+ "_nota": "Prova di riuso: nessun asset nuovo, solo tema, stagione e parametri. Luogo generico, non una ricostruzione.",
+ "tema": "torino_1920",
+ "neve": 0,
+ "usura": 0.55,
+ "seme": 9,
+ "camera": {
+  "centro": [
+   5,
+   0,
+   4
+  ],
+  "largo": 52
+ },
+ "sole": {
+  "az": -8,
+  "el": 33,
+  "forza": 4.6,
+  "colore": "#ffe2b4",
+  "morbido": 1.5
+ },
+ "cielo": {
+  "colore": "#8fb0c4",
+  "forza": 0.85
+ },
+ "cose": [
+  {
+   "asset": "lastra",
+   "mat": "strada",
+   "punti": [
+    [
+     2.6,
+     -60
+    ],
+    [
+     15,
+     -60
+    ],
+    [
+     15,
+     60
+    ],
+    [
+     2.6,
+     60
+    ]
+   ]
+  },
+  {
+   "asset": "lastra",
+   "mat": "marciapiede",
+   "pos": [
+    0,
+    0,
+    0.16
+   ],
+   "punti": [
+    [
+     -70,
+     -60
+    ],
+    [
+     2.6,
+     -60
+    ],
+    [
+     2.6,
+     60
+    ],
+    [
+     -70,
+     60
+    ]
+   ],
+   "spessore": 0.5
+  },
+  {
+   "asset": "lastra",
+   "mat": "marciapiede",
+   "pos": [
+    0,
+    0,
+    0.16
+   ],
+   "punti": [
+    [
+     15,
+     -60
+    ],
+    [
+     60,
+     -60
+    ],
+    [
+     60,
+     60
+    ],
+    [
+     15,
+     60
+    ]
+   ],
+   "spessore": 0.5
+  },
+  {
+   "asset": "edificio",
+   "pos": [
+    0,
+    -15,
+    0.1
+   ],
+   "rz": 90,
+   "campate": 7,
+   "passo": 4.4,
+   "piani": 2,
+   "alt": 4.6,
+   "profondita": 22,
+   "muro": "mattone",
+   "finestra": "grande",
+   "terra": [
+    "grande",
+    "grande",
+    "grande",
+    "portone",
+    "grande",
+    "grande",
+    "grande"
+   ],
+   "tetto": "sega",
+   "arco": true,
+   "lesene": true,
+   "luci": 0.05,
+   "comignoli": 0,
+   "insegna": [
+    "OFFICINE",
+    2,
+    5
+   ],
+   "seme": 3,
+   "copertura": "lamiera"
+  },
+  {
+   "asset": "edificio",
+   "pos": [
+    0,
+    17.5,
+    0.1
+   ],
+   "rz": 90,
+   "campate": 6,
+   "piani": 4,
+   "profondita": 12,
+   "muro": "intonaco_a",
+   "terra": [
+    "vetrina",
+    "porta",
+    "vetrina"
+   ],
+   "luci": 0.03,
+   "seme": 5
+  },
+  {
+   "asset": "edificio",
+   "pos": [
+    0,
+    -36,
+    0.1
+   ],
+   "rz": 90,
+   "campate": 6,
+   "piani": 3,
+   "profondita": 12,
+   "muro": "intonaco_c",
+   "terra": [
+    "finestra",
+    "porta"
+   ],
+   "luci": 0.03,
+   "cantiere": true,
+   "seme": 7
+  },
+  {
+   "asset": "binari",
+   "pos": [
+    9.5,
+    -60,
+    0.02
+   ],
+   "rz": 90,
+   "lung": 120,
+   "traversine": false
+  },
+  {
+   "asset": "cavi",
+   "punti": [
+    [
+     9.5,
+     -60,
+     5.1
+    ],
+    [
+     9.5,
+     -30,
+     5.1
+    ],
+    [
+     9.5,
+     0,
+     5.1
+    ],
+    [
+     9.5,
+     30,
+     5.1
+    ],
+    [
+     9.5,
+     60,
+     5.1
+    ]
+   ],
+   "freccia": 0.15
+  },
+  {
+   "asset": "tram",
+   "pos": [
+    9.5,
+    17
+   ],
+   "rz": 90
+  },
+  {
+   "asset": "barricata",
+   "pos": [
+    4.6,
+    1.5
+   ],
+   "rz": 90,
+   "lung": 8,
+   "alt": 1.5,
+   "seme": 5
+  },
+  {
+   "asset": "barricata",
+   "pos": [
+    4.4,
+    -7
+   ],
+   "rz": 84,
+   "lung": 5,
+   "alt": 1.3,
+   "seme": 6
+  },
+  {
+   "asset": "lampione",
+   "pos": [
+    15.9,
+    -27,
+    0.16
+   ],
+   "ripeti": [
+    5,
+    [
+     0,
+     11,
+     0
+    ]
+   ],
+   "acceso": false
+  },
+  {
+   "asset": "albero",
+   "pos": [
+    18.5,
+    -20,
+    0.1
+   ],
+   "ripeti": [
+    3,
+    [
+     0,
+     20,
+     0
+    ]
+   ],
+   "alt": 5,
+   "foglie": 0.6
+  },
+  {
+   "asset": "carro",
+   "pos": [
+    7.6,
+    -11
+   ],
+   "rz": 75,
+   "carico": "casse"
+  },
+  {
+   "asset": "carro",
+   "pos": [
+    12.8,
+    4
+   ],
+   "rz": 95,
+   "carico": "sacchi"
+  },
+  {
+   "asset": "colonna_manifesti",
+   "pos": [
+    17,
+    2,
+    0.16
+   ]
+  },
+  {
+   "asset": "striscione",
+   "pos": [
+    11,
+    -1
+   ],
+   "rz": 90,
+   "testo": "OCCUPATA",
+   "larg": 4.6,
+   "portatori": [
+    "operaio",
+    "operaio"
+   ]
+  },
+  {
+   "asset": "macerie",
+   "pos": [
+    7,
+    -24
+   ],
+   "larg": 3,
+   "prof": 2,
+   "n": 60
+  }
+ ],
+ "gruppi": [
+  {
+   "tipo": "folla",
+   "n": 46,
+   "percorso": [
+    [
+     7,
+     -9
+    ],
+    [
+     8,
+     8
+    ]
+   ],
+   "larghezza": 6,
+   "ruoli": [
+    "operaio",
+    "operaio",
+    "operaio",
+    "operaia"
+   ],
+   "pose": [
+    "fermo",
+    "fermo",
+    "grida",
+    "braccia_alte",
+    "cammina"
+   ]
+  },
+  {
+   "tipo": "folla",
+   "n": 5,
+   "percorso": [
+    [
+     5,
+     -9
+    ],
+    [
+     5,
+     9
+    ]
+   ],
+   "larghezza": 3,
+   "ruoli": [
+    "operaio"
+   ],
+   "pose": [
+    "porta"
+   ],
+   "mani": [
+    "bandiera"
+   ]
+  },
+  {
+   "tipo": "fila",
+   "n": 6,
+   "percorso": [
+    [
+     3.2,
+     -4.4
+    ],
+    [
+     3.2,
+     -0.8
+    ]
+   ],
+   "ruoli": [
+    "operaio"
+   ],
+   "pose": [
+    "guardia"
+   ],
+   "mani": [
+    "fucile"
+   ],
+   "guarda": 0,
+   "passo": 0.8,
+   "z": 0.16
+  },
+  {
+   "tipo": "coda",
+   "n": 14,
+   "percorso": [
+    [
+     12.6,
+     -4
+    ],
+    [
+     12.6,
+     -16
+    ]
+   ],
+   "ruoli": [
+    "operaia",
+    "bambino",
+    "borghese"
+   ],
+   "pose": [
+    "fermo"
+   ],
+   "mani": [
+    "cesto",
+    null
+   ],
+   "guarda": 90
+  },
+  {
+   "tipo": "folla",
+   "n": 16,
+   "percorso": [
+    [
+     17,
+     -22
+    ],
+    [
+     17,
+     20
+    ]
+   ],
+   "larghezza": 2,
+   "z": 0.16,
+   "ruoli": [
+    "borghese",
+    "operaia",
+    "bambino"
+   ],
+   "pose": [
+    "cammina",
+    "fermo"
+   ]
+  }
+ ],
+ "lampade": [],
+ "pittura": {
+  "forza": 0.6
+ }
+}

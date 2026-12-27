@@ -1,0 +1,25 @@
+{
+ "asset": "edificio",
+ "parametri": {
+  "piani": 4,
+  "campate": 4,
+  "profondita": 9,
+  "seme": 4,
+  "muro": "intonaco_b",
+  "luci": 0.4
+ },
+ "tema": "pietrogrado",
+ "neve": 0.6,
+ "usura": 0.6,
+ "rz": 90.0,
+ "pixel_per_metro": 15.0,
+ "ancora_px": [
+  114.1,
+  371.3
+ ],
+ "misure_m": [
+  10.06,
+  13.06,
+  18.72
+ ]
+}

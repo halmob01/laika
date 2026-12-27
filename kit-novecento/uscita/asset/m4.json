@@ -1,0 +1,21 @@
+{
+ "asset": "carro",
+ "parametri": {
+  "carico": "legna",
+  "slitta": true
+ },
+ "tema": "pietrogrado",
+ "neve": 0.5,
+ "usura": 0.6,
+ "rz": 30.0,
+ "pixel_per_metro": 42.0,
+ "ancora_px": [
+  90.2,
+  96.5
+ ],
+ "misure_m": [
+  5.3,
+  3.96,
+  1.36
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "asset": "figura",
+ "parametri": {
+  "ruolo": "operaia",
+  "posa": "infreddolito"
+ },
+ "tema": "pietrogrado",
+ "neve": 0,
+ "usura": 0.6,
+ "rz": -35.0,
+ "pixel_per_metro": 105.0,
+ "ancora_px": [
+  91.5,
+  229.3
+ ],
+ "misure_m": [
+  1.0,
+  0.98,
+  1.82
+ ]
+}

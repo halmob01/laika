@@ -1,0 +1,18 @@
+{
+ "asset": "tram",
+ "parametri": {},
+ "tema": "torino_1920",
+ "neve": 0,
+ "usura": 0.6,
+ "rz": 30.0,
+ "pixel_per_metro": 42.0,
+ "ancora_px": [
+  216.0,
+  252.5
+ ],
+ "misure_m": [
+  9.02,
+  6.65,
+  5.03
+ ]
+}

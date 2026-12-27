@@ -1,0 +1,22 @@
+{
+ "asset": "macerie",
+ "parametri": {
+  "larg": 4,
+  "prof": 3,
+  "n": 90
+ },
+ "tema": "pietrogrado",
+ "neve": 0,
+ "usura": 0.6,
+ "rz": 30.0,
+ "pixel_per_metro": 34.0,
+ "ancora_px": [
+  165.1,
+  163.0
+ ],
+ "misure_m": [
+  10.54,
+  10.62,
+  2.22
+ ]
+}

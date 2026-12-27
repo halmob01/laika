@@ -1,0 +1,22 @@
+{
+  "_nota": "Ogni asset usa solo questi nomi di materiale. Cambiare epoca o progetto = aggiungere un tema, non toccare gli asset. tipo: pennello | metallo | vetro | luce | terra",
+  "pietrogrado": {
+    "intonaco_a": ["#b99a5e", "pennello"], "intonaco_b": ["#7f8f8c", "pennello"], "intonaco_c": ["#97866f", "pennello"],
+    "mattone": ["#5f463b", "pennello"], "pietra": ["#7c8184", "pennello"], "cornice": ["#cfc3a4", "pennello"],
+    "tetto": ["#43504f", "metallo"], "legno": ["#5b4230", "pennello"], "legno_chiaro": ["#8d7048", "pennello"],
+    "ferro": ["#23282b", "metallo"], "ottone": ["#9a7432", "metallo"], "vetro": ["#1d2c36", "vetro"], "foglia": ["#4d5a34", "pennello"], "lamiera": ["#6b7678", "metallo"], "astrakan": ["#7b7770", "pennello"], "barba": ["#3a2a1e", "pennello"], "luce": ["#ff9320", "luce"],
+    "strada": ["#81796d", "terra"], "marciapiede": ["#77736b", "terra"], "ghiaccio": ["#7f9ba3", "ghiaccio"], "neve": ["#dfe3e2", "pennello"],
+    "macerie": ["#7a675a", "pennello"], "insegna": ["#1f2a2c", "pennello"], "scritta": ["#e6d9b5", "pennello"],
+    "rosso": ["#c8201a", "pennello"], "inchiostro": ["#1d1b1a", "pennello"], "carta": ["#e2d7ba", "pennello"],
+    "pelle": ["#c08a68", "pennello"], "stoffa_a": ["#3b3a3c", "pennello"], "stoffa_b": ["#4d3b30", "pennello"], "stoffa_c": ["#3a4a55", "pennello"], "stoffa_d": ["#6a5a45", "pennello"],
+    "scialle_a": ["#cfc4a6", "pennello"], "scialle_b": ["#7d3a30", "pennello"], "scialle_c": ["#6c8c98", "pennello"],
+    "divisa": ["#7d7462", "pennello"], "pelliccia": ["#4b443b", "pennello"], "cuoio": ["#33241a", "pennello"], "manto": ["#3b2a20", "pennello"],
+    "carrozza_a": ["#7a2a22", "metallo"], "carrozza_b": ["#d0bd8c", "metallo"], "fumo": ["#a89f98", "pennello"], "corteccia": ["#2f2925", "pennello"]
+  },
+  "torino_1920": {
+    "_base": "pietrogrado",
+    "intonaco_a": ["#c79a55", "pennello"], "intonaco_b": ["#b58a6a", "pennello"], "intonaco_c": ["#c9b48a", "pennello"], "mattone": ["#8c5038", "pennello"],
+    "tetto": ["#8a5138", "pennello"], "strada": ["#8a7a63", "terra"], "marciapiede": ["#9a8f7c", "terra"], "carrozza_a": ["#3f5a45", "metallo"], "divisa": ["#6f7560", "pennello"],
+    "scialle_a": ["#cfc4aa", "pennello"], "stoffa_c": ["#40566b", "pennello"], "pelliccia": ["#5c5040", "pennello"]
+  }
+}
