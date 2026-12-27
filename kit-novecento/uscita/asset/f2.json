@@ -1,0 +1,22 @@
+{
+ "asset": "figura",
+ "parametri": {
+  "ruolo": "anziana",
+  "posa": "grida",
+  "capo": "scialle_b"
+ },
+ "tema": "pietrogrado",
+ "neve": 0,
+ "usura": 0.6,
+ "rz": -35.0,
+ "pixel_per_metro": 105.0,
+ "ancora_px": [
+  99.9,
+  241.8
+ ],
+ "misure_m": [
+  1.03,
+  1.03,
+  1.93
+ ]
+}

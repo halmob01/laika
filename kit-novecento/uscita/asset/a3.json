@@ -1,0 +1,18 @@
+{
+ "asset": "braciere",
+ "parametri": {},
+ "tema": "pietrogrado",
+ "neve": 0,
+ "usura": 0.6,
+ "rz": 30.0,
+ "pixel_per_metro": 34.0,
+ "ancora_px": [
+  34.1,
+  62.4
+ ],
+ "misure_m": [
+  1.08,
+  1.09,
+  1.19
+ ]
+}

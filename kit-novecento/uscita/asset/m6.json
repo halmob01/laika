@@ -1,0 +1,21 @@
+{
+ "asset": "barricata",
+ "parametri": {
+  "lung": 5,
+  "alt": 1.9
+ },
+ "tema": "pietrogrado",
+ "neve": 0,
+ "usura": 0.6,
+ "rz": 30.0,
+ "pixel_per_metro": 42.0,
+ "ancora_px": [
+  193.3,
+  161.6
+ ],
+ "misure_m": [
+  7.92,
+  6.53,
+  2.65
+ ]
+}

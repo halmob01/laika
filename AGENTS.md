@@ -46,6 +46,7 @@ Poi: controlla branch e modifiche locali (non resettare lavoro altrui, mai force
 | `games/<gioco>/` | contenuti, schede scena, domande, fonti | LAIKA: si modificano i sorgenti in `source/` e si rigenera `game.json` con `npm run build:laika`; la struttura è in `canone.json` |
 | `site/<progetto>/` | home, tema, font, schede scena e `hero.config.json` del hero | il build `npm run build:home -- site/<progetto>` è generico: nessun nome di scena o tema nel suo codice |
 | `prototypes/`, `references/` | originali forniti dall'utente; kit della bottega (`prototypes/kit-*`) | gli originali dell'utente **non si modificano**: si creano derivati altrove. I `kit-*` si cambiano solo con la procedura del README della bottega |
+| `kit-novecento/` | progetto separato: kit isometrico per giochi sul Novecento e scena «La notte prima» | non fa parte di LAIKA né del suo piano; si comincia da `kit-novecento/STATO.md` |
 | `docs/` | documenti del kit; `docs/laika/` per il corso; `docs/archivio/` per la storia | vedi [docs/README.md](docs/README.md) |
 
 Regola di separazione: il motore (`src/`) e la bottega (`bottega/`) restano riutilizzabili da qualunque progetto. La parte generica di un'esigenza di LAIKA va nel motore o nella bottega (con test), quella specifica nei file del progetto.

@@ -1,0 +1,54 @@
+{
+ "titolo": "La notte prima",
+ "luogo": "Pietrogrado, quartiere di Vyborg. Notte del 22 febbraio 1917",
+ "apertura": ["Domani è la Giornata internazionale delle donne. Nella tua fabbrica tessile si parla di fermare i telai.", "Sei Vera. Hai una notte per portare con te chi sta attorno a questo fuoco. Non hai denaro né armi: hai solo le promesse. Ogni promessa resta scritta."],
+ "obiettivo": "Convinci almeno tre persone, poi torna al fuoco.",
+ "servono": 3,
+ "promesse": {"pane": "Pane", "pace": "Pace", "terra": "Terra", "potere": "Potere ai soviet"},
+ "protagonista": {"modello": "protagonista", "ritratto": "protagonista", "nome": "Vera", "pos": [6.9, -6.2], "velocita": 1.41},
+ "passanti": [{"modello": "passante", "giro": [[1.4, 6.2], [1.5, -9.0]], "velocita": 1.44, "pausa": 5}],
+ "persone": [
+  {"id": "agafja", "nome": "Agafja", "chi": "in fila dalle quattro", "modello": "anziana", "ritratto": "anziana", "pos": [3.75, -2.35], "guarda": "fuoco", "avvio": "a1", "dopo": {"si": "A domani, figlia. Porto la pentola vuota: farà rumore.", "no": "Va', va'. Io devo tenere il posto."}, "nodi": {
+    "a1": {"t": "Sono qui dalle quattro. Il forno apre alle otto, se apre. Ieri mi hanno chiuso la porta in faccia.", "r": [{"t": "Perché manca il pane?", "v": "a2"}, {"t": "Domani ci fermiamo. Vieni con noi.", "v": "a3"}]},
+    "a2": {"t": "Dicono che la farina c'è, ma i treni non arrivano. Dicono anche che metteranno le tessere. Io so soltanto che la fila è più lunga ogni notte.", "sai": "La fila si allunga ogni notte. Si parla di tessere per il pane.", "r": [{"t": "Se restiamo in fila, domani sarà uguale. Vieni a dirlo ad alta voce.", "v": "si"}, {"t": "Vieni, e domani sera avrai il pane.", "v": "si2", "p": "pane"}]},
+    "a3": {"t": "E chi mi tiene il posto? Se vengo e non cambia niente, resto senza pane due volte.", "r": [{"t": "Avrai il pane. Te lo prometto.", "v": "si2", "p": "pane"}, {"t": "Non lo so se cambierà. So che da sole non ci ascoltano.", "v": "a4"}]},
+    "a4": {"t": "Almeno non mi racconti favole. Dimmi: perché il pane non arriva?", "r": [{"t": "Perché mancano i treni e il combustibile. L'ho sentito dalla fornaia.", "v": "si", "se": "fornaia"}, {"t": "Non lo so.", "v": "no"}]},
+    "si": {"t": "Questo lo capisco. Vengo, e porto le altre della fila.", "esito": "si"},
+    "si2": {"t": "Il pane domani sera? Me lo ricorderò, sai. Vengo.", "esito": "si"},
+    "no": {"t": "Allora torna quando lo sai.", "torna": true}}},
+  {"id": "darja", "nome": "Darja", "chi": "lavora al forno", "modello": "fornaia", "ritratto": "fornaia", "pos": [1.55, -4.1], "guarda": [5, -4.6], "avvio": "d1", "dopo": {"si": "Domani il forno resta freddo. Che lo spieghino loro.", "no": "Devo rientrare, il padrone conta i minuti."}, "nodi": {
+    "d1": {"t": "Non guardarmi così. Il pane non lo nascondo io.", "r": [{"t": "Allora dove finisce?", "v": "d2"}, {"t": "Domani lascia spento il forno e vieni in strada.", "v": "d3"}]},
+    "d2": {"t": "La farina è ferma sui binari. E quando arriva manca il combustibile per cuocerla. Impastiamo metà di prima.", "sai": "La farina è ferma sui binari e manca il combustibile.", "segna": "fornaia", "r": [{"t": "Questo devono saperlo tutti. Vieni a raccontarlo.", "v": "si"}, {"t": "Ho capito. Grazie.", "v": "fine"}]},
+    "d3": {"t": "Se spengo il forno la fila se la prende con me, non con lo zar.", "r": [{"t": "Spiega alla fila che cosa succede davvero.", "v": "d2"}, {"t": "Faremo in modo che il forno lo comandi chi ci lavora.", "v": "si2", "p": "potere"}]},
+    "si": {"t": "Raccontarlo, sì. Sono stanca di prendermi gli insulti per colpa di altri. Vengo.", "esito": "si"},
+    "si2": {"t": "Il forno a noi? È grossa. Ma mi piace. Vengo, e vedremo se lo ripeti anche dopo.", "esito": "si"},
+    "fine": {"t": "Torna, se vuoi. Fino alle otto sono qui.", "torna": true}}},
+  {"id": "stepan", "nome": "Stepan", "chi": "operaio delle officine Putilov", "modello": "operaio", "ritratto": "operaio", "pos": [5.35, -0.35], "guarda": "fuoco", "avvio": "s1", "dopo": {"si": "Parlo coi miei prima dell'alba.", "no": "Ne riparliamo. Forse."}, "nodi": {
+    "s1": {"t": "Stamattina i cancelli della Putilov erano chiusi. Migliaia di noi fuori, senza paga. Chiamano noi quelli che fermano la produzione.", "sai": "Il 22 febbraio la direzione della Putilov ha chiuso i cancelli agli operai.", "segna": "putilov", "r": [{"t": "Allora domani hai tempo. Vieni con noi.", "v": "s2"}, {"t": "Che cosa chiedevate?", "v": "s3"}]},
+    "s2": {"t": "Con le donne dei telai? I compagni dicono di aspettare. Che non è ancora il momento.", "r": [{"t": "Noi ci fermiamo comunque. Voi guarderete?", "v": "si"}, {"t": "Dopo comanderanno i soviet. Te lo prometto.", "v": "si2", "p": "potere"}]},
+    "s3": {"t": "Paghe che bastino a mangiare. E il posto per i compagni licenziati.", "r": [{"t": "È quello che chiediamo noi. Uniamo le due cose.", "v": "si"}, {"t": "I compagni che cosa dicono di domani?", "v": "s2"}]},
+    "si": {"t": "No. Guardare no. Passo a svegliare i miei e ci vediamo al ponte.", "esito": "si"},
+    "si2": {"t": "I soviet, come nel 1905. Attenta: quella è una promessa che la gente viene a riscuotere. Ci sono.", "esito": "si"}}},
+  {"id": "timofej", "nome": "Timofej", "chi": "soldato di guardia al forno", "modello": "soldato", "ritratto": "soldato", "pos": [3.35, -7.0], "guarda": [6.5, -6.2], "avvio": "t1", "dopo": {"si": "Non ti ho mai vista. Buona fortuna.", "no": "Circolare. Per favore."}, "nodi": {
+    "t1": {"t": "Non si può stare qui. Cioè, si può. Ma non troppi.", "r": [{"t": "Quanti anni hai?", "v": "t2"}, {"t": "Domani, se passiamo di qui, che cosa farai?", "v": "t3"}]},
+    "t2": {"t": "Diciannove. A casa hanno due mani in meno per la semina. Dicono che in primavera ci mandano al fronte.", "sai": "Timofej è un contadino in divisa: teme il fronte e pensa alla semina.", "r": [{"t": "Sotto la divisa sei uno di noi. Domani, se passiamo di qui, che cosa farai?", "v": "t3"}, {"t": "Tornerai a casa. La guerra finirà presto.", "v": "si2", "p": "pace"}]},
+    "t3": {"t": "Quello che mi ordinano. Ma se in strada ci fosse mia madre, non so.", "r": [{"t": "Domani ci saranno tante madri. Guardale in faccia, prima di alzare il fucile.", "v": "si"}, {"t": "Se stai con noi avrai la terra del padrone.", "v": "si3", "p": "terra"}, {"t": "Fai il tuo dovere, allora.", "v": "no"}]},
+    "si": {"t": "In faccia. Va bene. Questo posso farlo.", "esito": "si"},
+    "si2": {"t": "Presto quando? No, non dirmelo. Lascia che ci creda stanotte. Domani tengo il fucile basso.", "esito": "si"},
+    "si3": {"t": "La terra. Mio padre l'ha aspettata tutta la vita. Domani tengo il fucile basso. Ma la terra, poi, la voglio.", "esito": "si"},
+    "no": {"t": "Sì. Il dovere. Buonanotte.", "torna": true}}},
+  {"id": "osip", "nome": "Osip", "chi": "marinaio di Kronštadt", "modello": "marinaio", "ritratto": "marinaio", "pos": [8.9, -0.7], "guarda": [5.4, -2.6], "avvio": "o1", "dopo": {"si": "Tieni il conto delle promesse. Io lo tengo.", "no": "Quando avrai qualcosa di vero da dire, sono qui."}, "nodi": {
+    "o1": {"t": "Ti guardo da mezz'ora. Vai da uno all'altro e a ognuno dai qualcosa. Che cosa dai a me?", "r": [{"t": "Niente. Ti chiedo di venire.", "v": "o2"}, {"t": "Il potere ai soviet, ai marinai come te.", "v": "o3"}]},
+    "o2": {"t": "Niente. È la prima offerta onesta che sento quest'inverno. E se vinciamo, chi tiene i conti?", "r": [{"t": "Tutti. Anche tu.", "v": "si"}, {"t": "I soviet. Te lo prometto.", "v": "si2", "p": "potere"}]},
+    "o3": {"t": "Parole grandi. Nel 1905 le ho sentite tutte, e poi ho sentito i fucili. Lo prometti davvero?", "r": [{"t": "Lo prometto.", "v": "si2", "p": "potere"}, {"t": "No. Posso promettere soltanto che domani ci sarò.", "v": "si"}]},
+    "si": {"t": "Allora ci sarò anch'io. E terrò i conti.", "esito": "si"},
+    "si2": {"t": "Bene. Io a Kronštadt ho buona memoria. Se un giorno ve lo dimenticate, verrò a ricordarvelo.", "sai": "Osip ha buona memoria: chiederà conto del potere promesso ai soviet.", "esito": "si"}}}
+ ],
+ "finale": {
+  "titolo": "23 febbraio 1917",
+  "testo": "All'alba le operaie tessili di Vyborg fermano i telai e scendono in strada. Vanno sotto le finestre delle altre fabbriche e chiamano gli operai. La giornata si chiude con la rivoluzione appena cominciata.",
+  "zero": "Non hai promesso niente. Vengono in pochi con te, ma nessuno potrà dirti che hai mentito.",
+  "conto": "Queste promesse ora sono un debito. Nei prossimi capitoli qualcuno verrà a chiederne conto.",
+  "documentato": "Documentato: lo sciopero delle operaie tessili del 23 febbraio (8 marzo nel nostro calendario), la serrata alla Putilov, le file per il pane, la difficoltà dei trasporti. Inventati: Vera, le persone attorno al fuoco e le loro parole."
+ }
+}

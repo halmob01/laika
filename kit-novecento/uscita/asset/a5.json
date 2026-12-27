@@ -1,0 +1,21 @@
+{
+ "asset": "albero",
+ "parametri": {
+  "alt": 6,
+  "foglie": 0.7
+ },
+ "tema": "pietrogrado",
+ "neve": 0,
+ "usura": 0.6,
+ "rz": 30.0,
+ "pixel_per_metro": 34.0,
+ "ancora_px": [
+  98.2,
+  263.9
+ ],
+ "misure_m": [
+  5.62,
+  5.9,
+  6.92
+ ]
+}

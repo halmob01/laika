@@ -1,0 +1,18 @@
+{
+ "asset": "colonna_manifesti",
+ "parametri": {},
+ "tema": "pietrogrado",
+ "neve": 0,
+ "usura": 0.6,
+ "rz": 30.0,
+ "pixel_per_metro": 34.0,
+ "ancora_px": [
+  51.0,
+  138.5
+ ],
+ "misure_m": [
+  2.24,
+  2.24,
+  3.66
+ ]
+}

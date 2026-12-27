@@ -1,0 +1,276 @@
+{
+ "titolo": "Attorno al fuoco",
+ "tema": "pietrogrado",
+ "neve": 0.6,
+ "usura": 0.7,
+ "seme": 2,
+ "camera": {
+  "centro": [
+   4.6,
+   -1.2,
+   1.1
+  ],
+  "largo": 11.5
+ },
+ "sole": {
+  "az": 20,
+  "el": 24,
+  "forza": 2.1,
+  "colore": "#f2c9a0",
+  "morbido": 2
+ },
+ "cielo": {
+  "colore": "#66789a",
+  "forza": 0.75
+ },
+ "cose": [
+  {
+   "asset": "lastra",
+   "mat": "strada",
+   "punti": [
+    [
+     2.6,
+     -60
+    ],
+    [
+     17,
+     -60
+    ],
+    [
+     17,
+     80
+    ],
+    [
+     2.6,
+     80
+    ]
+   ],
+   "neve": 0.5,
+   "tracce": 0
+  },
+  {
+   "asset": "lastra",
+   "mat": "marciapiede",
+   "pos": [
+    0,
+    0,
+    0.16
+   ],
+   "punti": [
+    [
+     -60,
+     -60
+    ],
+    [
+     2.6,
+     -60
+    ],
+    [
+     2.6,
+     80
+    ],
+    [
+     -60,
+     80
+    ]
+   ],
+   "spessore": 0.5,
+   "neve": 0.55
+  },
+  {
+   "asset": "lastra",
+   "mat": "marciapiede",
+   "pos": [
+    0,
+    0,
+    0.16
+   ],
+   "punti": [
+    [
+     17,
+     -60
+    ],
+    [
+     21,
+     -60
+    ],
+    [
+     21,
+     80
+    ],
+    [
+     17,
+     80
+    ]
+   ],
+   "spessore": 0.5,
+   "neve": 0.55
+  },
+  {
+   "asset": "edificio",
+   "_": "forno",
+   "pos": [
+    0,
+    -6,
+    0.1
+   ],
+   "rz": 90,
+   "campate": 6,
+   "piani": 2,
+   "profondita": 10,
+   "muro": "intonaco_a",
+   "terra": [
+    "vetrina",
+    "vetrina",
+    "porta",
+    "vetrina",
+    "portone",
+    "finestra"
+   ],
+   "insegna": [
+    "ХЛѢБЪ",
+    0,
+    4
+   ],
+   "luci": 0.34,
+   "seme": 3,
+   "neve": 0.86,
+   "bugnato": true,
+   "frontoni": false
+  },
+  {
+   "asset": "braciere",
+   "pos": [
+    4.6,
+    -1.4,
+    0
+   ]
+  },
+  {
+   "asset": "cumulo",
+   "pos": [
+    3.1,
+    2.8
+   ],
+   "rz": 90,
+   "lung": 4,
+   "alt": 0.5,
+   "larg": 1.2,
+   "seme": 4
+  },
+  {
+   "asset": "carro",
+   "pos": [
+    7.6,
+    2.6
+   ],
+   "rz": 80,
+   "carico": "legna"
+  },
+  {
+   "asset": "lampione",
+   "pos": [
+    2.9,
+    -5.2,
+    0.16
+   ]
+  }
+ ],
+ "lampade": [
+  {
+   "pos": [
+    4.6,
+    -1.4,
+    1.05
+   ],
+   "watt": 170,
+   "colore": "#ff9c58",
+   "r": 0.2
+  }
+ ],
+ "persone": [
+  {
+   "ruolo": "soldato",
+   "pos": [
+    3.75,
+    -0.45
+   ],
+   "rz": -55
+  },
+  {
+   "ruolo": "anziana",
+   "pos": [
+    3.55,
+    -1.9
+   ],
+   "rz": 20
+  },
+  {
+   "ruolo": "operaio",
+   "posa": "infreddolito",
+   "pos": [
+    4.7,
+    -0.15
+   ],
+   "rz": -95
+  },
+  {
+   "ruolo": "marinaio",
+   "pos": [
+    5.9,
+    -1.25
+   ],
+   "rz": -160
+  },
+  {
+   "ruolo": "operaia",
+   "pos": [
+    5.45,
+    -2.6
+   ],
+   "rz": 125
+  },
+  {
+   "ruolo": "borghese",
+   "posa": "cammina",
+   "pos": [
+    1.7,
+    0.9,
+    0.16
+   ],
+   "rz": -85
+  },
+  {
+   "ruolo": "operaia",
+   "posa": "infreddolito",
+   "pos": [
+    1.2,
+    -3.4,
+    0.16
+   ],
+   "rz": 90
+  },
+  {
+   "ruolo": "operaia",
+   "posa": "fermo",
+   "pos": [
+    1.7,
+    -4.4,
+    0.16
+   ],
+   "rz": 80
+  },
+  {
+   "ruolo": "operaio",
+   "posa": "base",
+   "pos": [
+    7.4,
+    -0.2
+   ],
+   "rz": 70
+  }
+ ],
+ "pittura": {
+  "vignetta": 0.3
+ }
+}

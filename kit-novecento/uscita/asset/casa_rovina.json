@@ -1,0 +1,24 @@
+{
+ "asset": "edificio",
+ "parametri": {
+  "piani": 3,
+  "campate": 4,
+  "profondita": 9,
+  "seme": 4,
+  "danni": 0.6
+ },
+ "tema": "pietrogrado",
+ "neve": 0,
+ "usura": 0.6,
+ "rz": 90.0,
+ "pixel_per_metro": 15.0,
+ "ancora_px": [
+  108.0,
+  292.3
+ ],
+ "misure_m": [
+  14.91,
+  16.6,
+  10.95
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "asset": "figura",
+ "parametri": {
+  "ruolo": "borghese",
+  "posa": "fermo"
+ },
+ "tema": "pietrogrado",
+ "neve": 0,
+ "usura": 0.6,
+ "rz": -35.0,
+ "pixel_per_metro": 105.0,
+ "ancora_px": [
+  94.7,
+  240.8
+ ],
+ "misure_m": [
+  0.9,
+  0.93,
+  1.96
+ ]
+}
