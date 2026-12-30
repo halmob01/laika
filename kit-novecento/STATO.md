@@ -1,4 +1,4 @@
-# Stato dei lavori (27 dicembre 2026)
+# Stato dei lavori (29 dicembre 2026)
 
 Per riprendere: leggere questo file, `LEGGIMI.md` e `RIFERIMENTI.md`.
 
@@ -8,16 +8,18 @@ Per riprendere: leggere questo file, `LEGGIMI.md` e `RIFERIMENTI.md`.
 - Ritratti a olio (`ritratti.py`, `kit/olio.py`).
 - Sfondo dipinto della scena `notte`, con due luci, profondità e mappa per camminare.
 - Dialoghi della scena (`gioco/notte.dialoghi.json`), motore (`gioco/pagina/`) e impacchettatore.
+- Secondo livello, «Il ghiaccio» (23 e 24 febbraio 1917): mappa di 102 x 64 metri, folla fino a 250 persone, cosacchi, polizia sul fiume. Motore `gioco/pagina/marcia.js`, modelli da `folla.py`.
 
 ## Da fare, in ordine
 1. Provare `uscita/la-notte-prima.html` su PC e telefoni veri: fluidità, leggibilità, durata.
 2. Migliorare: camminata lenta da un capo all'altro, abiti ancora rigidi, sagoma tratteggiata quando Vera è coperta.
 3. Capitolo successivo, dove le promesse fatte tornano come debito.
-4. Folla in movimento (navcat).
+4. «Il ghiaccio»: provarlo con persone vere. La taratura del fiume (ripari, cariche, coraggio) è stata fatta solo con un giocatore automatico.
 
 Già provato in Chromium emulato: partita fino al finale su PC (1280x800) e telefono (390x844), senza errori.
 
 ## Da controllare
+- «Il ghiaccio»: fonti usate, Trockij, *Storia della rivoluzione russa*, cap. VII (con la testimonianza di Kajurov), K. Murphy sulle officine del quartiere di Vyborg, *History of the Civil War in the USSR*, vol. I. Le cifre degli scioperanti sono stime e cambiano da fonte a fonte.
 - Storia: dettagli dei dialoghi, divise e abiti, date delle foto in `riferimenti/`.
 - Il carattere Propaganda (usato in Laika) è gratuito solo per uso personale.
 

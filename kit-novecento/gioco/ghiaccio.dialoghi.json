@@ -1,0 +1,89 @@
+{
+ "motore": "marcia",
+ "titolo": "Il ghiaccio",
+ "descrizione": "Pietrogrado dall'alto: una strada di fabbriche, il ponte e la Neva gelata. Tocca il terreno per camminare.",
+ "cerca": "Il ghiaccio: gioco storico isometrico in italiano, Pietrogrado, 23 e 24 febbraio 1917. Si guida una folla con un solo gesto, stretti o larghi: le fabbriche, i cosacchi, il ponte chiuso, la Neva gelata. Aspetto dipinto, interfaccia da manifesto.",
+ "luogo": "Pietrogrado, quartiere di Vyborg. Febbraio 1917",
+ "apertura": ["È il 23 febbraio, l'8 marzo del nostro calendario: la Giornata internazionale delle donne. Alla tessitura avete fermato i telai. Siete in quindici.", "Sei Vera. Non hai armi e non dai ordini. Hai una folla da tenere insieme: stretta ha voce e coraggio, larga passa dove una folla non passerebbe."],
+ "domandaStriscione": "Che cosa scrivete sullo striscione?",
+ "comandi": "Tocca il terreno per camminare. Stretti o Larghi: i due tasti in basso, oppure la barra spaziatrice.",
+ "parole": {
+  "pane": {"t": "Pane!", "d": "Dalla fila vengono tutti. Nelle officine escono in meno.", "detta": "pane"},
+  "guerra": {"t": "Abbasso la guerra!", "d": "Nella fila qualcuno ha paura. Nelle officine vi aspettavano.", "detta": "fine della guerra"},
+  "zar": {"t": "Abbasso lo zar!", "d": "Dalla fila vengono in poche. Nelle officine escono in tanti, se riuscite a farvi sentire.", "detta": "abbasso lo zar"}
+ },
+ "protagonista": {"modello": "protagonista"},
+ "volti": {
+  "vera": {"nome": "Vera", "chi": "operaia tessile", "ritratto": "protagonista"},
+  "agafja": {"nome": "Agafja", "chi": "in fila dalle quattro", "ritratto": "anziana"},
+  "stepan": {"nome": "Stepan", "chi": "operaio metallurgico", "ritratto": "operaio"},
+  "darja": {"nome": "Darja", "chi": "lavora al forno", "ritratto": "fornaia"},
+  "timofej": {"nome": "Timofej", "chi": "soldato di guardia al ponte", "ritratto": "soldato"}
+ },
+ "mappa": {
+  "ponte": [19.2, 26],
+  "chiusi": [[21.6, 20, 72, 32], [20.6, 5, 23, 11], [-10, -78, 0.9, 72]],
+  "cordone": {"n": 9, "riga": [22.6, 20.9, 31.1]},
+  "case": [[1.4, -39], [1.4, -60], [1.4, -18], [1.4, 4], [1.4, 22], [1.4, 40], [1.4, 60]]
+ },
+ "racconto": {
+  "data1": "Giovedì 23 febbraio",
+  "inizio": [10, -55],
+  "prime": 14,
+  "fila": {"n": 40, "x": 2.0, "da": [2, -26], "a": [2, -11]},
+  "giorno1": [
+   {"nome": "La tessitura", "porta": [1.2, -39], "soglia": 11, "escono": 45, "donne": 1, "scopo": "Portale sotto le finestre della tessitura e tienile strette: devono sentirvi da dentro.", "voci": ["Fuori! Basta lavorare!", "È la nostra giornata.", "Lasciate i telai!"]},
+   {"fila": true, "nome": "La fila del pane", "scopo": "Risali la strada fino al forno. C'è una fila che aspetta da stanotte.", "restano": "In {n} restano in fila. Chi ha figli a casa non può perdere il posto.",
+    "vengono": {"pane": 40, "guerra": 26, "zar": 14},
+    "dialogo": {
+     "pane": {"chi": "agafja", "t": "Pane, c'è scritto. Allora parlate di me. Sono qui dalle quattro e il forno è chiuso. Vengo. Veniamo tutte.", "via": "Venite"},
+     "guerra": {"chi": "agafja", "t": "Mio figlio è al fronte. Se finisce la guerra torna lui e tornano i treni con la farina. Io vengo. Le altre non so, hanno paura a dirlo.", "via": "Chi vuole venga"},
+     "zar": {"chi": "agafja", "t": "Abbasso lo zar? Figlia, io volevo soltanto il pane. Per quelle parole c'è la Siberia. Io vengo lo stesso, ma tante restano.", "via": "Chi vuole venga"}}},
+   {"nome": "L'officina", "porta": [1.2, 4], "soglia": {"pane": 60, "guerra": 60, "zar": 55}, "escono": {"pane": 55, "guerra": 75, "zar": 90}, "donne": 0.12, "scopo": "All'officina meccanica il rumore copre tutto. Servono più voci e qualche palla di neve contro i vetri.", "voci": ["Tirate ai vetri!", "Le bandiere oggi le portiamo noi."]},
+   {"nome": "Le officine Erikson", "porta": [1.2, 40], "soglia": {"pane": 110, "guerra": 110, "zar": 110}, "escono": {"pane": 45, "guerra": 50, "zar": 55}, "donne": 0.15, "scopo": "In fondo alla strada ci sono le officine Erikson. Arrivateci tutti.", "voci": ["Quanti siamo?", "Al ponte! In centro!"]}
+  ],
+  "ponte1": {"nome": "Il ponte Litejnyj", "scopo": "Il palazzo, la Duma, i ministri: è tutto di là dal fiume. Porta la folla al ponte.",
+   "dialogo": {"chi": "timofej", "t": "Indietro. Il ponte è chiuso, è un ordine. Non fatemi alzare la voce, vi prego. Fra poco è buio.", "r": [
+    {"t": "Hai la stessa età di mio fratello.", "v": {"chi": "timofej", "t": "Diciannove. E ho freddo come voi. Tornate a casa, per stasera.", "via": "Per stasera"}},
+    {"t": "Domani saremo di più.", "v": {"chi": "timofej", "t": "Domani sarò qui di nuovo. Non so se con lo stesso ordine.", "via": "A domani"}}]}},
+  "notte": {"scopo": "Si fa buio. Ognuno torna a casa sua.", "titolo": "La notte", "tasto": "Aspetta l'alba", "testi": ["Oggi eravate in {n}. In tutta la città hanno scioperato circa novantamila persone.", "Nessuno ha dato un appuntamento. Non c'è un capo, non c'è un piano. Domattina alle sei suonerà la sirena e ognuno, da solo, dovrà decidere se entrare in fabbrica.", "Tu esci di casa quando è ancora buio. La strada è vuota."]},
+  "giorno2": {"data": "Venerdì 24 febbraio", "sola": "Sei sola davanti alla tessitura.", "escono": [95, 80, 60], "coda": 34,
+   "dialogo": {"chi": "darja", "t": "Credevi di essere sola? Ho lasciato il forno spento. In città oggi sono fermi in duecentomila, il doppio di ieri. E senti che cosa gridano: ieri era pane, oggi c'è già chi grida contro la guerra e contro lo zar.", "via": "Andiamo"},
+   "scopo": "Oggi non serve chiamare: escono da soli. Risali la strada verso il ponte.", "apre": "I cancelli sono già aperti."},
+  "cosacchi": {"scatta": -24, "x": 9.8, "da": 26, "a": -70, "n": 13, "occhio": 5, "scopo": "Arrivano i cosacchi. Decidi in fretta: stretti o larghi?", "avviso": "I cosacchi a cavallo hanno sempre disperso le folle. Un muro li ferma, una strada aperta li lascia passare.", "muro": "Avete fatto muro. I cavalli si impennano e la gente ha paura. Allargatevi: lasciate un corridoio.", "strizza": "Il cosacco ti strizza l'occhio."},
+  "riga": {"y": -3, "x0": 1.6, "x1": 20, "n": 10, "nome": "Di là dai cavalli", "scopo": "Hanno sbarrato la strada con i cavalli. Trova il modo di passare.", "avviso": "Tutti insieme non ci passate. Uno alla volta, chinandosi, sì.",
+   "dialogo": {"chi": "stepan", "t": "Gli ufficiali li hanno messi di traverso. E quelli stanno fermi. Fermissimi, in perfetta disciplina. Guardali: nessuno gli ha ordinato di guardare sotto la pancia del cavallo.", "via": "Ho capito"}},
+  "ponte2": {"nome": "Il ponte Litejnyj", "scopo": "Porta la folla al ponte. Forse oggi l'ordine è cambiato.",
+   "dialogo": {"chi": "timofej", "t": "Siete tornati. Siete tantissimi. Il ponte è ancora chiuso e io devo ancora tenerlo chiuso.", "r": [
+    {"t": "E il fiume? Ti hanno ordinato di chiudere anche il fiume?", "v": {"chi": "timofej", "t": "Il fiume? No. Del fiume non mi hanno detto niente. C'è una scalinata, poco più giù. Il ghiaccio tiene. Attenti alla polizia a cavallo: loro non sono come noi.", "via": "Grazie"}},
+    {"t": "Allora restiamo qui finché non ci fate passare.", "v": {"chi": "timofej", "t": "Qui prima o poi arriva un ordine peggiore. Ascolta: a me hanno detto il ponte. Del fiume non mi hanno detto niente. C'è una scalinata, poco più giù.", "via": "Al fiume"}}]}},
+  "fiume": {"nome": "La riva del centro", "arrivo": [60, -22, -2], "scala": [20.6, 5, 23, 11], "zona": [32.5, 56.5], "approdo": [60, -21, 9], "oltre": 67.5, "vede": 17, "mucchio": 9,
+   "ripari": [[38, -2, 7.5], [47.5, -15, 7.5], [37, -23, 7.5], [54, 3, 7.5], [52, -38, 7.5]],
+   "ronde": [[{"x": 42.5, "da": 14, "a": -44}, {"x": 41, "da": 17, "a": -41}], [{"x": 52.5, "da": -46, "a": 12}, {"x": 51, "da": -49, "a": 9}]],
+   "scopo": "Scendi dalla scalinata e attraversa la Neva.",
+   "avviso": "La polizia a cavallo carica i gruppi. Larghi siete solo gente che attraversa un fiume. Dentro i cerchi, dietro le cataste di ghiaccio, potete stringervi.",
+   "stanchi": "Troppo tempo ognuno per conto suo: qualcuno torna indietro. Stringetevi dietro un riparo.",
+   "visti": "Vi hanno visti: eravate un mucchio. Allargatevi!", "grida": "Disperdetevi!", "colpiti": "In {n} sono stati travolti o sono scappati.", "aspetta": "Sei di là e dal ghiaccio ti vedono. Tienili larghi finché non arrivano."},
+  "fine": {"verso": [77, -8], "scopo": "Il ponte è ancora chiuso."}
+ },
+ "finale": {
+  "titolo": "Di là dal fiume",
+  "testo": "Siete passati in {n}. Eravate {p} alla scalinata, {sera} la sera prima, quindici all'inizio. Il ponte non si è mai aperto: non serviva più.",
+  "parola": {
+   "pane": "Sul vostro striscione c'era scritto «Pane!». È la parola che ha portato con te tutta la fila. Entro due giorni la stessa folla avrebbe chiesto molto di più.",
+   "guerra": "Sul vostro striscione c'era scritto «Abbasso la guerra!». Qualcuno è rimasto in fila per paura. Il governo che verrà dopo lo zar continuerà la guerra: questa domanda resterà aperta fino a ottobre.",
+   "zar": "Sul vostro striscione c'era scritto «Abbasso lo zar!». Il 23 febbraio erano ancora in pochi a dirlo ad alta voce. Una settimana dopo lo zar non c'era più."},
+  "dopo": "I giorni dopo. In sciopero, circa:",
+  "giorni": [
+   {"d": "23 febbraio", "n": 90, "t": "90 mila"},
+   {"d": "24 febbraio", "n": 200, "t": "200 mila"},
+   {"d": "25 febbraio", "n": 240, "t": "240 mila"},
+   {"d": "26 febbraio", "t": "L'ordine cambia: i soldati sparano sulla folla."},
+   {"d": "27 febbraio", "t": "Il reggimento Volynskij, che il giorno prima ha sparato, si ribella per primo. Altri lo seguono."},
+   {"d": "2 marzo", "t": "Lo zar Nicola II abdica."}],
+  "dolore": "Quel 26 febbraio la polizia contò circa quaranta morti soltanto in piazza Znamenskaja. La folla ne aveva portati via altri.",
+  "domanda": "Nessuno ha dato l'ordine di attraversare il fiume. Allora chi ha deciso?",
+  "documentato": ["Le operaie tessili che il 23 febbraio fermano le fabbriche e chiamano i metallurgici, anche a palle di neve contro le finestre.", "Il ponte Litejnyj sbarrato, il 23 e il 24.", "I cosacchi che il 24 passano nel corridoio aperto dalla folla, quello che strizza l'occhio e gli operai che si infilano sotto i cavalli: lo racconta l'operaio Kajurov, delle officine Erikson.", "La Neva gelata attraversata a piedi da migliaia di persone."],
+  "inventato": ["Vera, le altre persone con un nome e le loro parole.", "La forma della strada e la distanza fra le fabbriche, il ponte e la scalinata.", "Le cataste di ghiaccio usate come riparo e il modo in cui si muove la polizia sul fiume.", "I numeri della tua folla e il coraggio: sono indici del gioco."]
+ }
+}

@@ -5,7 +5,7 @@ from mathutils import Matrix, Vector
 from . import base, edifici, figure, oggetti
 from .base import Forma, imposta, lin
 
-ASSET = {n: getattr(m, n) for m, el in ((edifici, 'edificio ciminiera ponte'), (oggetti, 'lampione tram carro cavallo barricata colonna_manifesti albero binari cumulo cavi striscione bandiera fumo braciere'), (figure, 'figura')) for n in el.split()}
+ASSET = {n: getattr(m, n) for m, el in ((edifici, 'edificio ciminiera ponte'), (oggetti, 'lampione tram carro cavallo barricata colonna_manifesti albero binari cumulo cavi striscione bandiera fumo braciere discesa ghiaccio_tagliato'), (figure, 'figura')) for n in el.split()}
 
 def lastra(nome='lastra', punti=(), spessore=.2, mat='strada', seme=0):
     F = Forma(nome); n = len(punti); F.grezzo([(x, y, -spessore) for x, y in punti] + [(x, y, 0) for x, y in punti], [tuple(range(n))[::-1], tuple(range(n, 2 * n))] + [(i, (i + 1) % n, n + (i + 1) % n, n + i) for i in range(n)], mat); return F.oggetto()
