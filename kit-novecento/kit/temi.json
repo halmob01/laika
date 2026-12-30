@@ -5,7 +5,7 @@
     "mattone": ["#5f463b", "pennello"], "pietra": ["#7c8184", "pennello"], "cornice": ["#cfc3a4", "pennello"],
     "tetto": ["#43504f", "metallo"], "legno": ["#5b4230", "pennello"], "legno_chiaro": ["#8d7048", "pennello"],
     "ferro": ["#23282b", "metallo"], "ottone": ["#9a7432", "metallo"], "vetro": ["#1d2c36", "vetro"], "foglia": ["#4d5a34", "pennello"], "lamiera": ["#6b7678", "metallo"], "astrakan": ["#7b7770", "pennello"], "barba": ["#3a2a1e", "pennello"], "luce": ["#ff9320", "luce"],
-    "strada": ["#81796d", "terra"], "marciapiede": ["#77736b", "terra"], "ghiaccio": ["#7f9ba3", "ghiaccio"], "neve": ["#dfe3e2", "pennello"],
+    "strada": ["#81796d", "terra"], "marciapiede": ["#77736b", "terra"], "ghiaccio": ["#7f9ba3", "ghiaccio"], "ghiaccio_vivo": ["#86b3bf", "pennello"], "neve": ["#dfe3e2", "pennello"],
     "macerie": ["#7a675a", "pennello"], "insegna": ["#1f2a2c", "pennello"], "scritta": ["#e6d9b5", "pennello"],
     "rosso": ["#c8201a", "pennello"], "inchiostro": ["#1d1b1a", "pennello"], "carta": ["#e2d7ba", "pennello"],
     "pelle": ["#c08a68", "pennello"], "stoffa_a": ["#3b3a3c", "pennello"], "stoffa_b": ["#4d3b30", "pennello"], "stoffa_c": ["#3a4a55", "pennello"], "stoffa_d": ["#6a5a45", "pennello"],

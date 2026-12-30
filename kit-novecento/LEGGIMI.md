@@ -66,6 +66,21 @@ La scena è un'immagine dipinta con la sua mappa di profondità. Le persone sono
 
 Nei dialoghi: `t` testo, `r` risposte, `v` nodo di arrivo, `p` promessa fatta, `sai` nota nel taccuino, `segna`/`se` cosa saputa e cosa necessaria, `esito` persona convinta, `torna` se ne può riparlare.
 
+### Secondo motore: le marce (`"motore": "marcia"`)
+
+Una persona guida centinaia di persone su una mappa larga. Un solo gesto: **stretti** (voce e coraggio, ma si è un bersaglio) o **larghi** (si passa ovunque, ma il coraggio cala). Prima scena: `ghiaccio`.
+
+| Passo | Comando | Risultato |
+|---|---|---|
+| 1. Sfondo | `python sfondo.py scene/ghiaccio.json spento`, poi `acceso`, poi `python dipingi_sfondo.py ghiaccio` | `gioco/ghiaccio/`. Circa 11 minuti per luce |
+| 2. Folla | `python folla.py [nomi]` | `gioco/folla/`: persone leggere, cavallo con cavaliere, striscioni |
+| 3. Testi e regole | si scrive `gioco/ghiaccio.dialoghi.json` | dialoghi, soglie, posti, numeri, finale |
+| 4. Pagina | `NODI=.../node_modules node gioco/impacchetta.mjs ghiaccio uscita/il-ghiaccio.html` | un solo file |
+
+Il motore è `gioco/pagina/marcia.js`: non contiene nomi né fatti storici. Per le mappe grandi la scheda della scena accetta in `gioco`: `lato`, `passo`, `z`, `pianta`, `campioni`. Per provare in fretta: `?da=fiume` parte dal ghiaccio.
+
+Gli striscioni usano Inter (OFL), compreso in Blender: PT Serif del kit non ha il cirillico.
+
 I caratteri dei volti (tratti, emozione, rughe) sono in `CARATTERI`, dentro `kit/cast.py`.
 
 ### Da dove vengono i pezzi
@@ -79,7 +94,7 @@ I caratteri dei volti (tratti, emozione, rughe) sono in `CARATTERI`, dentro `kit
 | Strumento | Esito |
 |---|---|
 | meshoptimizer | Usato, tramite gltfpack, per alleggerire le persone |
-| Recast Navigation / navcat | Da usare quando la folla dovrà muoversi. Ora basta una griglia |
+| Recast Navigation / navcat | Non serve: anche la folla si muove su una griglia di distanze |
 | Material Maker | Utile per muri, neve e stoffe del calcolo in Blender |
 | Effekseer | Possibile per fumo e spari. Ora il fuoco è scritto nella pagina |
 | FastNoise Lite | Possibile per neve e terreni. Non serve ancora |

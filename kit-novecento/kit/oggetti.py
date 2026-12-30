@@ -110,3 +110,18 @@ def fumo(nome='fumo', alt=16, r=1.1, vento=(.8, .5), densita=.75, seme=0):
     for i in range(n): t = i / n; F.palla(vento[0] * alt * t ** 1.4 + R.gauss(0, r * t), vento[1] * alt * t ** 1.4 + R.gauss(0, r * t), alt * t * .8, r * (.55 + 2.1 * t) * R.uniform(.8, 1.15), 'fumo', n=16, k=10)
     o = F.oggetto(neve=0, usura=0); m = bpy.data.materials.new('fumo_velo'); m.use_nodes = True; N, L = m.node_tree.nodes, m.node_tree.links; P = N['Principled BSDF']; P.inputs['Base Color'].default_value = lin(tema(STATO['tema'])['fumo'][0]); P.inputs['Roughness'].default_value = 1
     w = N.new('ShaderNodeLayerWeight'); w.inputs[0].default_value = .35; q = N.new('ShaderNodeMapRange'); q.inputs[1].default_value = .15; q.inputs[2].default_value = .85; q.inputs[3].default_value = densita * .55; q.inputs[4].default_value = 0; L.new(w.outputs[1], q.inputs[0]); L.new(q.outputs[0], P.inputs['Alpha']); o.data.materials.clear(); o.data.materials.append(m); o.visible_shadow = False; return o
+def discesa(nome='discesa', alt=3.6, larg=6.0, pedata=.5, alzata=.2, seme=0):
+    """Scalinata di pietra dalla banchina al fiume. Origine in cima, al centro; scende verso +x."""
+    F = Forma(nome, seme, .008); n = round(alt / alzata); [F.scatola((i + .5) * pedata, 0, -alt - .4, pedata + .01, larg, alt + .4 - i * alzata, 'pietra') for i in range(n)]
+    for s in (-1, 1): [F.scatola((i + .5) * pedata * 3, s * (larg / 2 + .3), -alt - .4, pedata * 3 + .01, .6, alt + .95 - i * alzata * 3, 'pietra#blocchi') for i in range(math.ceil(n / 3))]
+    return F.oggetto()
+def ghiaccio_tagliato(nome='ghiaccio_tagliato', lung=7, file=3, alt=3, seme=0):
+    """Blocchi segati dal fiume e accatastati."""
+    F = Forma(nome, seme, .02); R = F.rnd; n = int(lung / 1.1)
+    for k in range(alt):
+        for i in range(n - k):
+            for j in range(file):
+                if k == alt - 1 and R.random() < .3: continue
+                F.scatola((i - (n - k - 1) / 2) * 1.12 + R.uniform(-.05, .05), (j - (file - 1) / 2) * .78 + R.uniform(-.04, .04), k * .6, 1.04, .7, .58, 'ghiaccio_vivo', R.uniform(-.05, .05))
+    for _ in range(5): F.scatola(R.uniform(-lung / 2, lung / 2), R.choice((-1, 1)) * (file * .39 + R.uniform(.5, 1.1)), -.05, 1, .7, .5, 'ghiaccio_vivo', R.uniform(0, 3))
+    return F.oggetto(neve=.75)
